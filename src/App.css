@@ -5,16 +5,5 @@
     .responsive{
       width:100%;
     }
-    .project-card{
-        width: 300px;
-    }
-    
   }
-
-@media(min-width:768px){
-    .project-card{
-        color: red;
-        width: 750px;
-    }
-}
 
